@@ -1,0 +1,36 @@
+.me{
+    
+    background-color:whitesmoke;
+    height: 600px;
+    
+    
+    
+}
+.in{
+    position: relative;
+    background-color: black;
+    height: 600px;
+    width: 1100px;
+    left: 100px;
+    color: lightcoral;
+    
+}
+.v{
+    background-color: white;
+}
+.i{
+    background-image: url(https://wallpapers.com/images/hd/glowing-neon-sahil-name-p4d78029aj4n9dp8.jpg);
+    height: 500px;
+    background-size: contain;
+    
+}
+    
+.in:hover{
+color: darkorchid;
+
+    
+}
+    
+.v:hover{
+    background-color: blueviolet;
+}
